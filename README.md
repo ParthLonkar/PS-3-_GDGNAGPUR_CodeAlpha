@@ -1,5 +1,7 @@
 Frontend is deployed, please check: https://agent-6a48e2f9fff81b6a60339985--agrirukshak.netlify.app/
+
 Frontend + Backend code is here in the repo only
+
 Whole project runs on our localhost
  
  # Agrichain

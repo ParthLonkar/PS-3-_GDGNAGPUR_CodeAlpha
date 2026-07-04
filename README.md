@@ -1,4 +1,6 @@
-﻿# Agrichain
+Note: This app runs fully via Docker on localhost. It isn't deployed on Vercel, as the backend (Node + PostgreSQL + Python ML service) requires persistent, multi-container infrastructure that Vercel's serverless platform doesn't support.
+ 
+ # Agrichain
 
 Hackathon-ready full stack project with auth, mandi prices, weather data, and AI recommendations.
 
